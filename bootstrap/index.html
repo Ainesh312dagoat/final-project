@@ -1,0 +1,129 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <title>Samsung Commercial Storefront | Home</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css">
+      <link href="css/styles.css" rel="stylesheet">
+  </head>
+  <body>
+      <nav class="navbar navbar-default navbar-static-top">
+  <div class="container-fluid">
+    <!-- Brand and toggle get grouped for better mobile display -->
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <!-- Logo Link -->
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.jpg" alt="Samsung" class="navbar-logo">
+      </a>
+    </div>
+
+    <!-- Collect the nav links, forms, and other content for toggling -->
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="appliances.html">Appliances</a></li>
+        <li><a href="audio.html">Audio</a></li>
+        <li><a href="computers.html">Computers & Displays</a></li>
+        <li><a href="mobile.html">Mobile & Wearables</a></li>
+        <li><a href="#" data-toggle="modal" data-target="#contactModal">Contact</a></li>        
+        <!-- Social Media Dropdown Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Social Media <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+            <li><a href="https://www.twitter.com" target="_blank">Twitter</a></li>
+            <li><a href="https://www.tiktok.com" target="_blank">TikTok</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div><!-- /.navbar-collapse -->
+  </div><!-- /.container-fluid -->
+</nav>
+
+      <div class="jumbotron text-center">
+          <div class="container">
+              <h1>Discover the New Era of Innovation</h1>
+              <p>From smart Bespoke appliances to revolutionary folding mobile technology. Experience a connected ecosystem designed to elevate your everyday life.</p>
+              <p><a class="btn btn-primary btn-lg" href="mobile.html" role="button">Explore Galaxy &raquo;</a></p>
+          </div>
+      </div>
+
+      <div class="container marketing">
+          <div class="row">
+              <div class="col-md-4 text-center card-item">
+                  <img src="images/flip.png" alt="Galaxy Z Flip" class="img-responsive center-block grid-img">
+                  <h3>Mobile & Wearables</h3>
+                  <p>Unfold the future with state-of-the-art smartphones, intelligent wearables, and health-tracking smart rings designed to keep you seamlessly connected.</p>
+                  <p><a class="btn btn-default" href="https://www.samsung.com/us/mobile/" target="_blank" role="button">Shop Mobile &raquo;</a></p>
+              </div>
+              <div class="col-md-4 text-center card-item">
+                  <img src="images/appliances.jpg" alt="Bespoke Kitchen" class="img-responsive center-block grid-img">
+                  <h3>Smart Appliances</h3>
+                  <p>Personalize your home setup with elegant, smart-connected Bespoke kitchen ranges, refrigerators, and cleaning appliances engineered for high-efficiency.</p>
+                  <p><a class="btn btn-default" href="https://www.samsung.com/us/home-appliances/" target="_blank" role="button">Shop Home &raquo;</a></p>
+              </div>
+              <div class="col-md-4 text-center card-item">
+                  <img src="images/buds.jpg" alt="Galaxy Buds3 Pro" class="img-responsive center-block grid-img">
+                  <h3>Audio & Sound</h3>
+                  <p>Immerse yourself in cinematic spatial audio. Experience advanced active noise canceling with our wireless earbuds and powerful Dolby Atmos home soundbars.</p>
+                  <p><a class="btn btn-default" href="https://www.samsung.com/us/televisions-home-theater/home-theater/" target="_blank" role="button">Shop Audio &raquo;</a></p>
+              </div>
+          </div>
+      </div>
+
+      <div class="modal fade" id="contactModal" tabindex="-1" role="dialog" aria-labelledby="contactModalLabel" aria-hidden="true">
+          <div class="modal-dialog">
+              <div class="modal-content">
+                  <div class="modal-header">
+                      <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                      <h4 class="modal-title" id="contactModalLabel">Contact Samsung Support</h4>
+                  </div>
+                  <div class="modal-body">
+                      <form role="form">
+                          <div class="form-group">
+                              <label for="name">Name:</label>
+                              <input type="text" class="form-control" id="name" placeholder="Enter name">
+                          </div>
+                          <div class="form-group">
+                              <label for="email">Email:</label>
+                              <input type="email" class="form-control" id="email" placeholder="Enter email">
+                          </div>
+                          <div class="form-group">
+                              <label for="message">Message:</label>
+                              <textarea class="form-control" id="message" rows="4" placeholder="How can we help you today?"></textarea>
+                          </div>
+                      </form>
+                      <p class="small text-muted text-center">Our customer experience staff will try our best to respond to any emails within 5 business days. Thank you for your patience!</p>
+                  </div>
+                  <div class="modal-footer">
+                      <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                      <button type="button" class="btn btn-primary">Send</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+      <footer class="footer">
+          <div class="container">
+              <div class="row">
+                  <div class="col-xs-6 text-left">
+                      <p class="text-muted">Site built by Ainesh</p>
+                  </div>
+                  <div class="col-xs-6 text-right">
+                      <a href="https://www.samsung.com" target="_blank" class="btn btn-danger btn-xs">Official Samsung Page</a>
+                  </div>
+              </div>
+          </div>
+      </footer>
+
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+      <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+  </body>
+  </html>
